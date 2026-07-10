@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #fffafb;
+        }
+
+.product-card {
+    background: white;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+/* Menambahkan transisi halus pada link menu */
+nav a {
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+
+/* Memastikan header tetap di atas */
+header {
+    background-color: white;
+    border-bottom: 1px solid #ffe4e6; /* Warna pink sangat muda */
+}
+/* css/style.css */
+.nav-link {
+    color: #ff4d7e;
+    border-bottom: 2px solid #ff4d7e;
+    padding-bottom: 0.25rem;
+}
+.nav-link:hover {
+    color: #ff4d7e;
+}

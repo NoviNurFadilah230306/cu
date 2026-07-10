@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luvie Beauty - Make Up Cantik, Mood Jadi Naik!</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="text-gray-800">
+    <script src="js/script.js"></script>
+</body>
+</html>
+    
+
+    <div class="bg-[#ff4d7e] text-white text-xs py-2 text-center font-medium relative">
+        🎁 Gratis Ongkir seluruh Indonesia min. belanja Rp200.000
+        <div class="absolute right-4 top-2 hidden md:flex items-center space-x-3 text-sm">
+            <a href="#" class="hover:opacity-80"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="hover:opacity-80"><i class="fab fa-tiktok"></i></a>
+            <a href="#" class="hover:opacity-80"><i class="fa-solid fa-x"></i></a>
+        </div>
+    </div>
+
+    <header class="bg-white border-b border-pink-100 sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex flex-col md:flex-row items-center justify-between gap-4">
+            <div class="flex items-center justify-between w-full md:w-auto">
+                <span class="text-2xl font-bold text-[#ff4d7e] tracking-wide">Luvie<span class="text-xs block font-normal tracking-widest text-center text-gray-400">BEAUTY</span></span>
+                <button class="md:hidden text-gray-600"><i class="fa-solid fa-bars text-xl"></i></button>
+            </div>
+
+           <nav class="hidden md:flex items-center space-x-6 text-sm font-medium text-gray-600">
+    <a href="index.html" class="text-[#ff4d7e] border-b-2 border-[#ff4d7e] pb-1">Home</a>
+    <a href="produk.html" class="hover:text-[#ff4d7e]">Produk</a>
+    <div class="relative group cursor-pointer">
+        <span class="hover:text-[#ff4d7e]">Kategori <i class="fa-solid fa-chevron-down text-xs"></i></span>
+        <!-- Dropdown bisa ditambahkan di sini nanti -->
+    </div>
+    <a href="promo.html" class="hover:text-[#ff4d7e]">Promo</a>
+    <a href="tentang.html" class="hover:text-[#ff4d7e]">Tentang Kami</a>
+    <a href="kontak.html" class="hover:text-[#ff4d7e]">Kontak</a>
+</nav>
+
+            <div class="flex items-center space-x-4 w-full md:w-auto justify-between md:justify-end">
+                <div class="relative w-full md:w-64">
+                    <input type="text" placeholder="Cari produk makeup..." class="w-full text-xs bg-gray-50 border border-gray-200 rounded-full pl-4 pr-10 py-2 focus:outline-none focus:border-pink-300">
+                    <i class="fa-solid fa-magnifying-glass absolute right-3 top-2.5 text-gray-400 text-sm"></i>
+                </div>
+                <div class="flex items-center space-x-4 text-gray-600 relative">
+                    <a href="#" class="hover:text-[#ff4d7e]"><i class="fa-regular fa-user text-lg"></i></a>
+                    <a href="#" class="hover:text-[#ff4d7e] relative">
+                        <i class="fa-regular fa-heart text-lg"></i>
+                        <span class="absolute -top-2 -right-2 bg-[#ff4d7e] text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center">3</span>
+                    </a>
+                    <a href="#" class="hover:text-[#ff4d7e] relative">
+                        <i class="fa-solid fa-bag-shopping text-lg"></i>
+                        <span id="cart-count" class="absolute -top-2 -right-2 bg-[#ff4d7e] text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="bg-gradient-to-r from-pink-50 to-orange-50 py-12 md:py-20 overflow-hidden">
+        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-8 items-center relative">
+            <div class="space-y-6 z-10">
+                <span class="inline-block bg-white text-[#ff4d7e] text-xs font-semibold px-3 py-1.5 rounded-full shadow-sm">✨ Makeup Collection 2025</span>
+                <h1 class="text-4xl md:text-5xl font-extrabold text-gray-900 leading-tight">
+                    Make Up Cantik,<br>
+                    <span class="text-[#ff4d7e]">Mood Jadi Naik!</span> ❤️
+                </h1>
+                <p class="text-gray-500 text-sm md:text-base max-w-md">
+                    Temukan produk makeup favoritmu dengan kualitas terbaik dan harga yang bikin happy!
+                </p>
+                <div class="flex flex-wrap gap-4 pt-2">
+                    <button class="bg-[#ff4d7e] text-white font-medium text-sm px-6 py-3 rounded-full hover:bg-pink-600 transition shadow-lg shadow-pink-100"><i class="fa-solid fa-bag-shopping mr-2"></i> Belanja Sekarang</button>
+                    <button class="bg-white text-gray-700 font-medium text-sm px-6 py-3 rounded-full border border-gray-200 hover:bg-gray-50 transition">Lihat Koleksi 👀</button>
+                </div>
+            </div>
+            <div class="relative flex justify-center items-center">
+                <div class="w-72 h-72 md:w-96 md:h-96 bg-pink-200 rounded-full opacity-40 absolute blur-3xl"></div>
+                <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&q=80&w=600" alt="Makeup Bundle" class="w-4/5 md:w-full max-w-sm rounded-3xl shadow-2xl relative z-10 transform rotate-3 hover:rotate-0 transition duration-500">
+            </div>
+        </div>
+    </section>
+
+    <section class="container mx-auto px-4 -mt-8 relative z-20">
+        <div class="bg-white rounded-2xl shadow-sm border border-pink-50 p-6 grid grid-cols-2 md:grid-cols-4 gap-6 text-center md:text-left">
+            <div class="flex flex-col md:flex-row items-center space-y-2 md:space-y-0 md:space-x-3 justify-center">
+                <div class="w-12 h-12 bg-pink-50 rounded-full flex items-center justify-center text-[#ff4d7e] text-xl"><i class="fa-solid fa-truck-fast"></i></div>
+                <div>
+                    <h4 class="text-xs md:text-sm font-bold text-gray-800">Gratis Ongkir</h4>
+                    <p class="text-[11px] text-gray-400">Min. belanja Rp200RB</p>
+                </div>
+            </div>
+            <div class="flex flex-col md:flex-row items-center space-y-2 md:space-y-0 md:space-x-3 justify-center">
+                <div class="w-12 h-12 bg-pink-50 rounded-full flex items-center justify-center text-[#ff4d7e] text-xl"><i class="fa-solid fa-certificate"></i></div>
+                <div>
+                    <h4 class="text-xs md:text-sm font-bold text-gray-800">100% Original</h4>
+                    <p class="text-[11px] text-gray-400">Produk asli & terpercaya</p>
+                </div>
+            </div>
+            <div class="flex flex-col md:flex-row items-center space-y-2 md:space-y-0 md:space-x-3 justify-center">
+                <div class="w-12 h-12 bg-pink-50 rounded-full flex items-center justify-center text-[#ff4d7e] text-xl"><i class="fa-solid fa-shield-halved"></i></div>
+                <div>
+                    <h4 class="text-xs md:text-sm font-bold text-gray-800">Pembayaran Aman</h4>
+                    <p class="text-[11px] text-gray-400">Checkout 100% aman</p>
+                </div>
+            </div>
+            <div class="flex flex-col md:flex-row items-center space-y-2 md:space-y-0 md:space-x-3 justify-center">
+                <div class="w-12 h-12 bg-pink-50 rounded-full flex items-center justify-center text-[#ff4d7e] text-xl"><i class="fa-solid fa-headset"></i></div>
+                <div>
+                    <h4 class="text-xs md:text-sm font-bold text-gray-800">Customer Support</h4>
+                    <p class="text-[11px] text-gray-400">08.00 - 21.00 WIB</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container mx-auto px-4 py-12">
+        <div class="flex justify-between items-center mb-6">
+            <h2 class="text-lg font-bold text-gray-900 flex items-center gap-2">❤️ Kategori Populer ❤️</h2>
+            <a href="#" class="text-xs font-semibold text-[#ff4d7e] hover:underline">Lihat semua kategori <i class="fa-solid fa-arrow-right ml-1"></i></a>
+        </div>
+        <div class="grid grid-cols-4 md:grid-cols-8 gap-4">
+            <div class="flex flex-col items-center bg-white p-3 rounded-2xl border border-pink-50 text-center cursor-pointer hover:shadow-md transition">
+                <div class="w-14 h-14 bg-pink-50 rounded-full mb-2 flex items-center justify-center text-xl text-pink-400">🧴</div>
+                <span class="text-xs font-medium text-gray-700">Foundation</span>
+            </div>
+            <div class="flex flex-col items-center bg-white p-3 rounded-2xl border border-pink-50 text-center cursor-pointer hover:shadow-md transition">
+                <div class="w-14 h-14 bg-pink-50 rounded-full mb-2 flex items-center justify-center text-xl text-pink-400">🧏‍♀️</div>
+                <span class="text-xs font-medium text-gray-700">Cushion</span>
+            </div>
+            <div class="flex flex-col items-center bg-white p-3 rounded-2xl border border-pink-50 text-center cursor-pointer hover:shadow-md transition">
+                <div class="w-14 h-14 bg-pink-50 rounded-full mb-2 flex items-center justify-center text-xl text-pink-400">💄</div>
+                <span class="text-xs font-medium text-gray-700">Lipstick</span>
+            </div>
+            <div class="flex flex-col items-center bg-white p-3 rounded-2xl border border-pink-50 text-center cursor-pointer hover:shadow-md transition">
+                <div class="w-14 h-14 bg-pink-50 rounded-full mb-2 flex items-center justify-center text-xl text-pink-400">🎨</div>
+                <span class="text-xs font-medium text-gray-700">Eyeshadow</span>
+            </div>
+            <div class="flex flex-col items-center bg-white p-3 rounded-2xl border border-pink-50 text-center cursor-pointer hover:shadow-md transition">
+                <div class="w-14 h-14 bg-pink-50 rounded-full mb-2 flex items-center justify-center text-xl text-pink-400">🌸</div>
+                <span class="text-xs font-medium text-gray-700">Blush On</span>
+            </div>
+            <div class="flex flex-col items-center bg-white p-3 rounded-2xl border border-pink-50 text-center cursor-pointer hover:shadow-md transition">
+                <div class="w-14 h-14 bg-pink-50 rounded-full mb-2 flex items-center justify-center text-xl text-pink-400">✏️</div>
+                <span class="text-xs font-medium text-gray-700">Concealer</span>
+            </div>
+            <div class="flex flex-col items-center bg-white p-3 rounded-2xl border border-pink-50 text-center cursor-pointer hover:shadow-md transition">
+                <div class="w-14 h-14 bg-pink-50 rounded-full mb-2 flex items-center justify-center text-xl text-pink-400">💦</div>
+                <span class="text-xs font-medium text-gray-700">Setting Spray</span>
+            </div>
+            <div class="flex flex-col items-center bg-white p-3 rounded-2xl border border-pink-50 text-center cursor-pointer hover:shadow-md transition">
+                <div class="w-14 h-14 bg-pink-50 rounded-full mb-2 flex items-center justify-center text-xl text-pink-400">🖌️</div>
+                <span class="text-xs font-medium text-gray-700">Makeup Tools</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="container mx-auto px-4 py-6">
+        <div class="flex justify-between items-center mb-6">
+            <h2 class="text-lg font-bold text-gray-900 flex items-center gap-2">❤️ Produk Terlaris ❤️</h2>
+            <a href="#" class="text-xs font-semibold text-[#ff4d7e] hover:underline">Lihat semua produk <i class="fa-solid fa-arrow-right ml-1"></i></a>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-6 gap-4">
+            
+            <div class="bg-white border border-gray-100 rounded-2xl p-3 flex flex-col justify-between shadow-sm relative group">
+                <span class="absolute top-3 left-3 bg-[#ff4d7e] text-white text-[10px] font-bold px-2 py-0.5 rounded-full z-10">BEST SELLER</span>
+                <button class="absolute top-3 right-3 text-gray-300 hover:text-red-500 z-10"><i class="fa-regular fa-heart"></i></button>
+                <div class="w-full h-40 bg-gray-50 rounded-xl mb-3 overflow-hidden flex items-center justify-center">
+                    <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&q=80&w=200" alt="Product" class="object-cover h-32 group-hover:scale-105 transition">
+                </div>
+                <div>
+                    <div class="flex items-center text-amber-400 text-[10px] mb-1">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <span class="text-gray-400 ml-1">(128)</span>
+                    </div>
+                    <h3 class="text-xs font-bold text-gray-800 line-clamp-2 h-8">Maybelline Fit Me Foundation</h3>
+                    <div class="mt-2">
+                        <span class="text-xs font-extrabold text-gray-900 block">Rp129.000</span>
+                        <span class="text-[10px] text-gray-400 line-through">Rp166.000</span>
+                    </div>
+                    <button class="w-full mt-3 bg-pink-50 text-[#ff4d7e] text-xs font-bold py-2 rounded-xl hover:bg-[#ff4d7e] hover:text-white transition flex items-center justify-center gap-1">
+                        <i class="fa-solid fa-basket-shopping text-[11px]"></i> Keranjang
+                    </button>
+                </div>
+            </div>
+
+            <div class="bg-white border border-gray-100 rounded-2xl p-3 flex flex-col justify-between shadow-sm relative group">
+                <span class="absolute top-3 left-3 bg-orange-400 text-white text-[10px] font-bold px-2 py-0.5 rounded-full z-10">NEW</span>
+                <button class="absolute top-3 right-3 text-gray-300 hover:text-red-500 z-10"><i class="fa-regular fa-heart"></i></button>
+                <div class="w-full h-40 bg-gray-50 rounded-xl mb-3 overflow-hidden flex items-center justify-center">
+                    <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&q=80&w=200" alt="Product" class="object-cover h-32 group-hover:scale-105 transition">
+                </div>
+                <div>
+                    <div class="flex items-center text-amber-400 text-[10px] mb-1">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <span class="text-gray-400 ml-1">(96)</span>
+                    </div>
+                    <h3 class="text-xs font-bold text-gray-800 line-clamp-2 h-8">Wardah Colorfit Cushion</h3>
+                    <div class="mt-2">
+                        <span class="text-xs font-extrabold text-gray-900 block">Rp109.000</span>
+                        <span class="text-[10px] text-gray-400 line-through">Rp139.000</span>
+                    </div>
+                    <button class="w-full mt-3 bg-pink-50 text-[#ff4d7e] text-xs font-bold py-2 rounded-xl hover:bg-[#ff4d7e] hover:text-white transition flex items-center justify-center gap-1">
+                        <i class="fa-solid fa-basket-shopping text-[11px]"></i> Keranjang
+                    </button>
+                </div>
+            </div>
+
+            <div class="bg-white border border-gray-100 rounded-2xl p-3 flex flex-col justify-between shadow-sm relative group">
+                <span class="absolute top-3 left-3 bg-red-50 text-red-500 border border-red-200 text-[10px] font-bold px-2 py-0.5 rounded-full z-10">-15%</span>
+                <button class="absolute top-3 right-3 text-gray-300 hover:text-red-500 z-10"><i class="fa-regular fa-heart"></i></button>
+                <div class="w-full h-40 bg-gray-50 rounded-xl mb-3 overflow-hidden flex items-center justify-center">
+                    <img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&q=80&w=200" alt="Product" class="object-cover h-32 group-hover:scale-105 transition">
+                </div>
+                <div>
+                    <div class="flex items-center text-amber-400 text-[10px] mb-1">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <span class="text-gray-400 ml-1">(110)</span>
+                    </div>
+                    <h3 class="text-xs font-bold text-gray-800 line-clamp-2 h-8">Make Over Powerstay Lipstick</h3>
+                    <div class="mt-2">
+                        <span class="text-xs font-extrabold text-gray-900 block">Rp84.000</span>
+                        <span class="text-[10px] text-gray-400 line-through">Rp99.000</span>
+                    </div>
+                    <button class="w-full mt-3 bg-pink-50 text-[#ff4d7e] text-xs font-bold py-2 rounded-xl hover:bg-[#ff4d7e] hover:text-white transition flex items-center justify-center gap-1">
+                        <i class="fa-solid fa-basket-shopping text-[11px]"></i> Keranjang
+                    </button>
+                </div>
+            </div>
+
+            <div class="bg-white border border-gray-100 rounded-2xl p-3 flex flex-col justify-between shadow-sm relative group">
+                <span class="absolute top-3 left-3 bg-[#ff4d7e] text-white text-[10px] font-bold px-2 py-0.5 rounded-full z-10">BEST SELLER</span>
+                <button class="absolute top-3 right-3 text-gray-300 hover:text-red-500 z-10"><i class="fa-regular fa-heart"></i></button>
+                <div class="w-full h-40 bg-gray-50 rounded-xl mb-3 overflow-hidden flex items-center justify-center">
+                    <img src="https://images.unsplash.com/photo-1631730359575-38e4755d772b?auto=format&fit=crop&q=80&w=200" alt="Product" class="object-cover h-32 group-hover:scale-105 transition">
+                </div>
+                <div>
+                    <div class="flex items-center text-amber-400 text-[10px] mb-1">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <span class="text-gray-400 ml-1">(78)</span>
+                    </div>
+                    <h3 class="text-xs font-bold text-gray-800 line-clamp-2 h-8">Emina Cheeklit Blush</h3>
+                    <div class="mt-2">
+                        <span class="text-xs font-extrabold text-gray-900 block">Rp49.000</span>
+                        <span class="text-[10px] text-gray-400 line-through">Rp65.000</span>
+                    </div>
+                    <button class="w-full mt-3 bg-pink-50 text-[#ff4d7e] text-xs font-bold py-2 rounded-xl hover:bg-[#ff4d7e] hover:text-white transition flex items-center justify-center gap-1">
+                        <i class="fa-solid fa-basket-shopping text-[11px]"></i> Keranjang
+                    </button>
+                </div>
+            </div>
+
+            <div class="bg-white border border-gray-100 rounded-2xl p-3 flex flex-col justify-between shadow-sm relative group">
+                <span class="absolute top-3 left-3 bg-red-50 text-red-500 border border-red-200 text-[10px] font-bold px-2 py-0.5 rounded-full z-10">-20%</span>
+                <button class="absolute top-3 right-3 text-gray-300 hover:text-red-500 z-10"><i class="fa-regular fa-heart"></i></button>
+                <div class="w-full h-40 bg-gray-50 rounded-xl mb-3 overflow-hidden flex items-center justify-center">
+                    <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&q=80&w=200" alt="Product" class="object-cover h-32 group-hover:scale-105 transition">
+                </div>
+                <div>
+                    <div class="flex items-center text-amber-400 text-[10px] mb-1">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <span class="text-gray-400 ml-1">(87)</span>
+                    </div>
+                    <h3 class="text-xs font-bold text-gray-800 line-clamp-2 h-8">ESQA Eyeshadow Palette</h3>
+                    <div class="mt-2">
+                        <span class="text-xs font-extrabold text-gray-900 block">Rp159.000</span>
+                        <span class="text-[10px] text-gray-400 line-through">Rp199.000</span>
+                    </div>
+                    <button class="w-full mt-3 bg-pink-50 text-[#ff4d7e] text-xs font-bold py-2 rounded-xl hover:bg-[#ff4d7e] hover:text-white transition flex items-center justify-center gap-1">
+                        <i class="fa-solid fa-basket-shopping text-[11px]"></i> Keranjang
+                    </button>
+                </div>
+            </div>
+
+            <div class="bg-white border border-gray-100 rounded-2xl p-3 flex flex-col justify-between shadow-sm relative group">
+                <span class="absolute top-3 left-3 bg-orange-400 text-white text-[10px] font-bold px-2 py-0.5 rounded-full z-10">NEW</span>
+                <button class="absolute top-3 right-3 text-gray-300 hover:text-red-500 z-10"><i class="fa-regular fa-heart"></i></button>
+                <div class="w-full h-40 bg-gray-50 rounded-xl mb-3 overflow-hidden flex items-center justify-center">
+                    <img src="https://images.unsplash.com/photo-1608248597481-496100c80836?auto=format&fit=crop&q=80&w=200" alt="Product" class="object-cover h-32 group-hover:scale-105 transition">
+                </div>
+                <div>
+                    <div class="flex items-center text-amber-400 text-[10px] mb-1">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <span class="text-gray-400 ml-1">(64)</span>
+                    </div>
+                    <h3 class="text-xs font-bold text-gray-800 line-clamp-2 h-8">Luxcrime Setting Spray</h3>
+                    <div class="mt-2">
+                        <span class="text-xs font-extrabold text-gray-900 block">Rp89.000</span>
+                        <span class="text-[10px] text-gray-400 line-through">Rp119.000</span>
+                    </div>
+                    <button class="w-full mt-3 bg-pink-50 text-[#ff4d7e] text-xs font-bold py-2 rounded-xl hover:bg-[#ff4d7e] hover:text-white transition flex items-center justify-center gap-1">
+                        <i class="fa-solid fa-basket-shopping text-[11px]"></i> Keranjang
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="container mx-auto px-4 py-8 grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-gradient-to-r from-pink-100 to-pink-200 rounded-3xl p-6 flex items-center justify-between relative overflow-hidden">
+            <div class="space-y-4 z-10 max-w-[60%]">
+                <h3 class="text-xl font-extrabold text-gray-900">Diskon Spesial Untuk Kamu!</h3>
+                <p class="text-xs text-gray-600">Dapatkan diskon hingga 50% untuk produk pilihan!</p>
+                <button class="bg-[#ff4d7e] text-white text-xs font-bold px-4 py-2.5 rounded-full hover:bg-pink-600 shadow-sm"><i class="fa-solid fa-bag-shopping mr-1"></i> Belanja Sekarang</button>
+            </div>
+            <div class="w-16 h-16 bg-yellow-300 rounded-full flex items-center justify-center text-xs font-black text-gray-900 transform rotate-12 absolute right-24 top-6 border-2 border-white shadow-md">50% OFF</div>
+            <span class="text-7xl absolute right-4 bottom-4">🐰</span>
+        </div>
+
+        <div class="bg-[#fff4e6] rounded-3xl p-6 flex flex-col justify-between relative overflow-hidden">
+            <div class="space-y-2 max-w-[70%]">
+                <h3 class="text-xl font-extrabold text-gray-900">Subscribe & Dapatkan Promo!</h3>
+                <p class="text-xs text-gray-600">Berlangganan newsletter dan dapatkan info terbaru serta promo menarik setiap minggu.</p>
+            </div>
+            <div class="mt-4 flex gap-2 w-full max-w-sm z-10">
+                <input type="email" placeholder="Masukkan email kamu..." class="text-xs bg-white border border-orange-200 rounded-full px-4 py-2.5 flex-1 focus:outline-none">
+                <button class="bg-[#ff4d7e] text-white text-xs font-bold px-4 py-2.5 rounded-full hover:bg-pink-600 flex items-center gap-1 shrink-0"><i class="fa-solid fa-paper-plane"></i> Subscribe</button>
+            </div>
+            <span class="text-7xl absolute right-4 bottom-4 opacity-80">🐻</span>
+        </div>
+    </section>
+
+    <footer class="bg-pink-50 pt-12 pb-6 border-t border-pink-100">
+        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8 text-sm text-gray-600 mb-8">
+            <div class="space-y-4">
+                <span class="text-xl font-bold text-[#ff4d7e] tracking-wide">Luvie<span class="text-[10px] block font-normal tracking-widest text-gray-400">BEAUTY</span></span>
+                <p class="text-xs text-gray-500 leading-relaxed">Toko makeup online terpercaya dengan produk original, harga terbaik, dan pelayanan untukmu. ❤️</p>
+                <div class="flex space-x-3 text-gray-400">
+                    <a href="#" class="hover:text-[#ff4d7e]"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="hover:text-[#ff4d7e]"><i class="fab fa-tiktok"></i></a>
+                    <a href="#" class="hover:text-[#ff4d7e]"><i class="fab fa-youtube"></i></a>
+                    <a href="#" class="hover:text-[#ff4d7e]"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div>
+                <h4 class="font-bold text-gray-900 mb-3 text-xs tracking-wider uppercase">Informasi</h4>
+                <ul class="space-y-2 text-xs">
+                    <li><a href="#" class="hover:text-[#ff4d7e]">Tentang Kami</a></li>
+                    <li><a href="#" class="hover:text-[#ff4d7e]">Cara Belanja</a></li>
+                    <li><a href="#" class="hover:text-[#ff4d7e]">Pembayaran</a></li>
+                    <li><a href="#" class="hover:text-[#ff4d7e]">Pengiriman</a></li>
+                    <li><a href="#" class="hover:text-[#ff4d7e]">Kebijakan Privasi</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="font-bold text-gray-900 mb-3 text-xs tracking-wider uppercase">Bantuan</h4>
+                <ul class="space-y-2 text-xs">
+                    <li><a href="#" class="hover:text-[#ff4d7e]">FAQ</a></li>
+                    <li><a href="#" class="hover:text-[#ff4d7e]">Return & Refund</a></li>
+                    <li><a href="#" class="hover:text-[#ff4d7e]">Lacak Pesanan</a></li>
+                    <li><a href="#" class="hover:text-[#ff4d7e]">Syarat & Ketentuan</a></li>
+                    <li><a href="#" class="hover:text-[#ff4d7e]">Hubungi Kami</a></li>
+                </ul>
+            </div>
+
+            <div class="space-y-4">
+                <div>
+                    <h4 class="font-bold text-gray-900 mb-3 text-xs tracking-wider uppercase">Metode Pembayaran</h4>
+                    <div class="flex flex-wrap gap-2 text-xs font-mono font-bold text-gray-400">
+                        <span class="bg-white border px-2 py-1 rounded">BCA</span>
+                        <span class="bg-white border px-2 py-1 rounded">Mandiri</span>
+                        <span class="bg-white border px-2 py-1 rounded">BRI</span>
+                        <span class="bg-white border px-2 py-1 rounded">OVO</span>
+                        <span class="bg-white border px-2 py-1 rounded">DANA</span>
+                        <span class="bg-white border px-2 py-1 rounded">QRIS</span>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-bold text-gray-900 mb-2 text-xs tracking-wider uppercase">Newsletter</h4>
+                    <div class="flex gap-1">
+                        <input type="email" placeholder="Masukkan email..." class="text-xs bg-white border border-gray-200 rounded-l px-3 py-1.5 w-full focus:outline-none">
+                        <button class="bg-[#ff4d7e] text-white text-xs px-3 rounded-r hover:bg-pink-600">Kirim</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="border-t border-pink-100 pt-4 text-center text-[11px] text-gray-400">
+            © 2025 Luvie Beauty. All Rights Reserved.
+        </div>
+    </footer>
+
+    <button class="fixed bottom-4 right-4 bg-[#ff4d7e] text-white w-8 h-8 rounded-full flex items-center justify-center shadow-md hover:bg-pink-600 transition z-50">
+        <i class="fa-solid fa-arrow-up text-xs"></i>
+    </button>
+
+</body>
+</html>
